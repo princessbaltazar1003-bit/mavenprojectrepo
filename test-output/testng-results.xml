@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-22T14:21:53 PST" name="Default suite" finished-at="2025-09-22T14:22:17 PST" duration-ms="23872">
+    <groups>
+    </groups>
+    <test started-at="2025-09-22T14:21:53 PST" name="Default test" finished-at="2025-09-22T14:22:17 PST" duration-ms="23872">
+      <class name="Test.TestLogin">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:Test.TestLogin@62ddbd7e]" started-at="2025-09-22T14:21:53 PST" name="setUp" finished-at="2025-09-22T14:22:01 PST" duration-ms="8058" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginFailure()[pri:0, instance:Test.TestLogin@62ddbd7e]" started-at="2025-09-22T14:22:01 PST" name="testLoginFailure" finished-at="2025-09-22T14:22:03 PST" duration-ms="1534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Test.TestLogin@62ddbd7e]" started-at="2025-09-22T14:22:03 PST" name="tearDown" finished-at="2025-09-22T14:22:04 PST" duration-ms="1069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:Test.TestLogin@62ddbd7e]" started-at="2025-09-22T14:22:04 PST" name="setUp" finished-at="2025-09-22T14:22:13 PST" duration-ms="9688" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginSuccess()[pri:0, instance:Test.TestLogin@62ddbd7e]" started-at="2025-09-22T14:22:13 PST" name="testLoginSuccess" finished-at="2025-09-22T14:22:16 PST" duration-ms="2291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginSuccess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Test.TestLogin@62ddbd7e]" started-at="2025-09-22T14:22:16 PST" name="tearDown" finished-at="2025-09-22T14:22:17 PST" duration-ms="1185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.TestLogin -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
